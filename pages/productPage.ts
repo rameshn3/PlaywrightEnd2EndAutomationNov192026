@@ -1,4 +1,4 @@
-import {Locator, Page} from "@playwright/test";
+import {expect,Locator, Page} from "@playwright/test";
 import {BasePage} from "./basePage";
 
 export class ProductPage extends BasePage {
@@ -13,6 +13,7 @@ export class ProductPage extends BasePage {
     private productList: Locator;
     private productImage: Locator;
     private productSortDropdown: Locator;
+    private productItems: Locator;
 
     constructor(page: Page) {
         super(page);
@@ -27,6 +28,7 @@ export class ProductPage extends BasePage {
         this.productList = page.locator('.inventory_list');
         this.productImage = page.locator('.inventory_item_img');
         this.productSortDropdown = page.locator('.product_sort_container');
+         this.productItems = page.locator('.inventory_item');
     }
 
     //check product page is loaded by checking the title
@@ -84,6 +86,7 @@ export class ProductPage extends BasePage {
 //logout from the application
     async logout(): Promise<void> {
         await this.hamburgerMenuButton.click();
+         await expect(this.logoutLink).toBeVisible();
         await this.logoutLink.click();
     }
 
@@ -103,4 +106,24 @@ export class ProductPage extends BasePage {
         }
         return prices;
     }
+
+    //get number of products in the products page
+   async getNumberOfProducts(): Promise<number> {
+    return await this.productItems.count();
+}
+
+    //get product names
+    async getProductNames(): Promise<string[]> {
+        const nameElements = await this.productName.elementHandles();
+        const names: string[] = [];
+        for (const element of nameElements) {
+            const text = await element.textContent();
+            names.push(text?.trim() || '');
+        }
+        return names;
+    }
+
+    getProductItems(): Locator {
+    return this.productItems;
+}
 }
