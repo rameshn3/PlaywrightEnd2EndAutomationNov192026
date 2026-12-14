@@ -2,14 +2,14 @@ import {Locator, Page} from "@playwright/test";
 import {BasePage} from "./basePage";
 
 export class CheckoutPage extends BasePage {
-    private checkoutTitle: Locator;
+    readonly checkoutTitle: Locator;
     private firstNameInput: Locator;
     private lastNameInput: Locator;
     private postalCodeInput: Locator;
     private continueButton: Locator;
     private cancelButton: Locator;
     private finishButton: Locator;
-    private successMessage: Locator;
+    readonly successMessage: Locator;
     private backHomeButton: Locator;
     private generatePdfButton: Locator;
 
@@ -22,7 +22,10 @@ export class CheckoutPage extends BasePage {
         this.continueButton = page.getByText('Continue');
         this.cancelButton = page.getByText('Cancel');
         this.finishButton = page.getByText('Finish');
-        this.successMessage = page.locator('.complete-header');
+        this.successMessage = page.getByText(
+            'Thank you for your order!',
+            { exact: true }
+        );
         this.backHomeButton = page.getByText('Back Home');
         this.generatePdfButton = page.getByText('Generate PDF');
     }
@@ -67,8 +70,7 @@ export class CheckoutPage extends BasePage {
     
     //is success page loaded by checking the success message
     async isSuccessPageLoaded(): Promise<boolean> {
-        const txt = await this.successMessage.textContent();
-        return txt?.trim() === 'THANK YOU FOR YOUR ORDER';
+        return await this.successMessage.isVisible();
     }
 
     //click the back home button
