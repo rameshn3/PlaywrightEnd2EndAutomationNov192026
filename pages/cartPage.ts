@@ -4,6 +4,7 @@ import {BasePage} from "./basePage";
 export class CartPage extends BasePage {
     private cartTitle: Locator;
     private cartItems: Locator;
+    private cartItemName: Locator;
     private checkoutButton: Locator;
     private continueShoppingButton: Locator;
   
@@ -14,7 +15,7 @@ export class CartPage extends BasePage {
         this.cartItems = page.locator('.cart_item');
         this.checkoutButton = page.getByText('Checkout');
         this.continueShoppingButton = page.getByText('Continue Shopping');
-       
+        this.cartItemName = page.locator('.inventory_item_name');
     }
 
     //check cart page is loaded by checking the title
@@ -66,4 +67,10 @@ export class CartPage extends BasePage {
         const quantityTxt = await quantityLocator.textContent();
         return quantityTxt ? parseInt(quantityTxt.trim()) : 0;
     }
+
+    async getProductsInCart(): Promise<string[]> {
+        const productNames = await this.cartItemName.allTextContents();
+        return productNames.map(name => name.trim());
+    }
+    
 }
