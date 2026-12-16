@@ -1,0 +1,2 @@
+Data written to file: ./testdata/cartProductCount.txt
+Successfully logged out.

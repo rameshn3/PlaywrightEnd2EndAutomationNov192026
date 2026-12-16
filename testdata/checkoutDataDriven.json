@@ -1,0 +1,17 @@
+[
+    {
+        "firstName": "John",
+        "lastName": "Doe",
+        "postalCode": "12345"
+    },
+    {
+        "firstName": "Jane",
+        "lastName": "Smith",
+        "postalCode": "67890"
+    },
+    {
+        "firstName": "Alice",
+        "lastName": "Johnson",
+        "postalCode": "54321"
+    }
+]

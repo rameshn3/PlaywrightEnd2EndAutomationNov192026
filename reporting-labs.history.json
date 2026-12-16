@@ -1,0 +1,240 @@
+[
+ {
+  "time": 1797388203325,
+  "duration": 44338.524,
+  "passed": 27,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 27,
+  "tests": {
+   "chromium::tests/saucedemo/cartPage.spec.ts::Cart Page Tests › Verify products in the cart": [
+    "p",
+    14253
+   ],
+   "chromium::tests/saucedemo/cartPage.spec.ts::Cart Page Tests › Verify product price in the cart": [
+    "p",
+    16559
+   ],
+   "chromium::tests/saucedemo/cartPage.spec.ts::Cart Page Tests › Verify product quantity in the cart": [
+    "p",
+    16338
+   ],
+   "chromium::tests/saucedemo/cartPage.spec.ts::Cart Page Tests › Remove product from the cart": [
+    "p",
+    17367
+   ],
+   "chromium::tests/saucedemo/cartPage.spec.ts::Cart Page Tests › click checkout button navigates to checkout page": [
+    "p",
+    15927
+   ],
+   "chromium::tests/saucedemo/cartPage.spec.ts::Cart Page Tests › click continue shopping button navigates back to product page": [
+    "p",
+    4693
+   ],
+   "chromium::tests/saucedemo/checkout-csv-datadriven.spec.ts::Checkout Page Tests › verify order completion flow with data set 1--John Doe 60543": [
+    "p",
+    5266
+   ],
+   "chromium::tests/saucedemo/checkout-csv-datadriven.spec.ts::Checkout Page Tests › verify order completion flow with data set 2--Alice A 70543": [
+    "p",
+    10821
+   ],
+   "chromium::tests/saucedemo/checkout-csv-datadriven.spec.ts::Checkout Page Tests › verify order completion flow with data set 3--James Smith 60789": [
+    "p",
+    9591
+   ],
+   "chromium::tests/saucedemo/checkout-datadriven.spec.ts::Checkout Page Tests › verify order completion flow with data set 1--John Doe 12345": [
+    "p",
+    8010
+   ],
+   "chromium::tests/saucedemo/checkout-datadriven.spec.ts::Checkout Page Tests › verify order completion flow with data set 2--Jane Smith 67890": [
+    "p",
+    6191
+   ],
+   "chromium::tests/saucedemo/checkout-datadriven.spec.ts::Checkout Page Tests › verify order completion flow with data set 3--Alice Johnson 54321": [
+    "p",
+    5149
+   ],
+   "chromium::tests/saucedemo/checkout.spec.ts::Checkout Page Tests › verify order completion flow": [
+    "p",
+    5515
+   ],
+   "chromium::tests/saucedemo/checkout.spec.ts::Checkout Page Tests › verify cancel button in checkout page navigates back to cart page": [
+    "p",
+    5853
+   ],
+   "chromium::tests/saucedemo/checkout.spec.ts::Checkout Page Tests › verify cancel button in overview page navigates back to cart page": [
+    "p",
+    6128
+   ],
+   "chromium::tests/saucedemo/loginpage.spec.ts::Login Page Tests › should login with valid credentials": [
+    "p",
+    5547
+   ],
+   "chromium::tests/saucedemo/loginpage.spec.ts::Login Page Tests › should show error message with locked out user": [
+    "p",
+    4031
+   ],
+   "chromium::tests/saucedemo/loginpage.spec.ts::Login Page Tests › should show error message with invalid user": [
+    "p",
+    1968
+   ],
+   "chromium::tests/saucedemo/products.spec.ts::Product Page Tests › should display the products and verify products list": [
+    "p",
+    4177
+   ],
+   "chromium::tests/saucedemo/products.spec.ts::Product Page Tests › should add a product to the cart and verify the cart count": [
+    "p",
+    4068
+   ],
+   "chromium::tests/saucedemo/products.spec.ts::Product Page Tests › should add all products to the cart and verify the cart count": [
+    "p",
+    4058
+   ],
+   "chromium::tests/saucedemo/products.spec.ts::Product Page Tests › should add a product to the cart by name and verify the cart count": [
+    "p",
+    3690
+   ],
+   "chromium::tests/saucedemo/products.spec.ts::Product Page Tests › should remove a product from the cart by name and verify the cart count": [
+    "p",
+    5331
+   ],
+   "chromium::tests/saucedemo/products.spec.ts::Product Page Tests › should sort products by price low to high and verify the order": [
+    "p",
+    3566
+   ],
+   "chromium::tests/saucedemo/products.spec.ts::Product Page Tests › should sort products by price high to low and verify the order": [
+    "p",
+    4866
+   ],
+   "chromium::tests/saucedemo/products.spec.ts::Product Page Tests › should sort products by name A to Z and verify the order": [
+    "p",
+    4125
+   ],
+   "chromium::tests/saucedemo/products.spec.ts::Product Page Tests › should navigate to shopping cart and verify the cart page is loaded": [
+    "p",
+    3772
+   ]
+  }
+ },
+ {
+  "time": 1797388663245,
+  "duration": 41677.652,
+  "passed": 27,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 27,
+  "tests": {
+   "chromium::tests/saucedemo/cartPage.spec.ts::Cart Page Tests › Verify products in the cart": [
+    "p",
+    12543
+   ],
+   "chromium::tests/saucedemo/cartPage.spec.ts::Cart Page Tests › Verify product price in the cart": [
+    "p",
+    14972
+   ],
+   "chromium::tests/saucedemo/cartPage.spec.ts::Cart Page Tests › Verify product quantity in the cart": [
+    "p",
+    13737
+   ],
+   "chromium::tests/saucedemo/cartPage.spec.ts::Cart Page Tests › Remove product from the cart": [
+    "p",
+    16363
+   ],
+   "chromium::tests/saucedemo/cartPage.spec.ts::Cart Page Tests › click checkout button navigates to checkout page": [
+    "p",
+    17325
+   ],
+   "chromium::tests/saucedemo/cartPage.spec.ts::Cart Page Tests › click continue shopping button navigates back to product page": [
+    "p",
+    4055
+   ],
+   "chromium::tests/saucedemo/checkout-csv-datadriven.spec.ts::Checkout Page Tests › verify order completion flow with data set 1--John Doe 60543": [
+    "p",
+    5283
+   ],
+   "chromium::tests/saucedemo/checkout-csv-datadriven.spec.ts::Checkout Page Tests › verify order completion flow with data set 2--Alice A 70543": [
+    "p",
+    6558
+   ],
+   "chromium::tests/saucedemo/checkout-csv-datadriven.spec.ts::Checkout Page Tests › verify order completion flow with data set 3--James Smith 60789": [
+    "p",
+    5260
+   ],
+   "chromium::tests/saucedemo/checkout-datadriven.spec.ts::Checkout Page Tests › verify order completion flow with data set 1--John Doe 12345": [
+    "p",
+    6201
+   ],
+   "chromium::tests/saucedemo/checkout-datadriven.spec.ts::Checkout Page Tests › verify order completion flow with data set 2--Jane Smith 67890": [
+    "p",
+    5897
+   ],
+   "chromium::tests/saucedemo/checkout-datadriven.spec.ts::Checkout Page Tests › verify order completion flow with data set 3--Alice Johnson 54321": [
+    "p",
+    7959
+   ],
+   "chromium::tests/saucedemo/checkout.spec.ts::Checkout Page Tests › verify order completion flow": [
+    "p",
+    5084
+   ],
+   "chromium::tests/saucedemo/checkout.spec.ts::Checkout Page Tests › verify cancel button in checkout page navigates back to cart page": [
+    "p",
+    4414
+   ],
+   "chromium::tests/saucedemo/checkout.spec.ts::Checkout Page Tests › verify cancel button in overview page navigates back to cart page": [
+    "p",
+    5933
+   ],
+   "chromium::tests/saucedemo/loginpage.spec.ts::Login Page Tests › should login with valid credentials": [
+    "p",
+    4539
+   ],
+   "chromium::tests/saucedemo/loginpage.spec.ts::Login Page Tests › should show error message with locked out user": [
+    "p",
+    3383
+   ],
+   "chromium::tests/saucedemo/loginpage.spec.ts::Login Page Tests › should show error message with invalid user": [
+    "p",
+    2351
+   ],
+   "chromium::tests/saucedemo/products.spec.ts::Product Page Tests › should display the products and verify products list": [
+    "p",
+    4134
+   ],
+   "chromium::tests/saucedemo/products.spec.ts::Product Page Tests › should add a product to the cart and verify the cart count": [
+    "p",
+    4788
+   ],
+   "chromium::tests/saucedemo/products.spec.ts::Product Page Tests › should add all products to the cart and verify the cart count": [
+    "p",
+    4062
+   ],
+   "chromium::tests/saucedemo/products.spec.ts::Product Page Tests › should add a product to the cart by name and verify the cart count": [
+    "p",
+    8518
+   ],
+   "chromium::tests/saucedemo/products.spec.ts::Product Page Tests › should remove a product from the cart by name and verify the cart count": [
+    "p",
+    4655
+   ],
+   "chromium::tests/saucedemo/products.spec.ts::Product Page Tests › should sort products by price low to high and verify the order": [
+    "p",
+    4413
+   ],
+   "chromium::tests/saucedemo/products.spec.ts::Product Page Tests › should sort products by price high to low and verify the order": [
+    "p",
+    4596
+   ],
+   "chromium::tests/saucedemo/products.spec.ts::Product Page Tests › should sort products by name A to Z and verify the order": [
+    "p",
+    4514
+   ],
+   "chromium::tests/saucedemo/products.spec.ts::Product Page Tests › should navigate to shopping cart and verify the cart page is loaded": [
+    "p",
+    4570
+   ]
+  }
+ }
+]
