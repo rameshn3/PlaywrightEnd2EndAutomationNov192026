@@ -3,16 +3,32 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test:ui": "cross-env ENV_ID=dev npx playwright test tests/saucedemo --project=chromium",
+    "test:ui:headed": "cross-env ENV_ID=dev npx playwright test tests/saucedemo --project=chromium --headed",
+    "test:ui:firefox": "cross-env ENV_ID=dev npx playwright test tests/saucedemo --project=firefox",
+    "test:ui:webkit": "cross-env ENV_ID=dev npx playwright test tests/saucedemo --project=webkit",
+    "test:ui:all": "cross-env ENV_ID=dev npx playwright test tests/saucedemo --project=chromium --project=firefox --project=webkit",
+    "test:ui:report": "npx playwright show-report",
+    "allure:generate": "npx allure generate playwright-report/allure-results --clean -o playwright-report/allure-report",
+    "allure:open": "npx allure open playwright-report/allure-report",
+    "allure:serve": "npx allure serve playwright-report/allure-results",
+    "test:file:dev": "cross-env ENV_ID=dev npx playwright test --project=chromium"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6"
+    "@types/node": "^26.6.6",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.16.0",
+    "reporting-labs": "^0.6.26"
   },
   "dependencies": {
+    "cross-env": "^10.1.0",
+    "csv-parse": "^7.0.3",
     "dotenv": "^18.0.10"
   }
 }

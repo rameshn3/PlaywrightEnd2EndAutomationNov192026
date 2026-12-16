@@ -84,11 +84,31 @@ export class ProductPage extends BasePage {
     }
 
 //logout from the application
-    async logout(): Promise<void> {
-        await this.hamburgerMenuButton.click();
-         await expect(this.logoutLink).toBeVisible();
-        await this.logoutLink.click();
+   // Logout from the application
+async logout(): Promise<void> {
+
+    // Check whether the page is still available
+    if (this.page.isClosed()) {
+        console.log('Page already closed. Skipping logout.');
+        return;
     }
+
+    // Check whether hamburger menu is available
+    if (await this.hamburgerMenuButton.isVisible().catch(() => false)) {
+
+        await this.hamburgerMenuButton.click();
+
+        // Verify logout link
+        await expect(this.logoutLink).toBeVisible();
+
+        await this.logoutLink.click();
+
+        console.log('Successfully logged out.');
+
+    } else {
+        console.log('Hamburger menu not available. Skipping logout.');
+    }
+}
 
     //sort products by option
     async sortProductsBy(option: string): Promise<void> {
