@@ -1,0 +1,23 @@
+- generic [ref=f1e3]:
+  - generic [ref=f1e6]:
+    - heading "Reset Password" [level=6] [ref=f1e7]
+    - separator [ref=f1e8]
+    - paragraph [ref=f1e9]:
+      - paragraph [ref=f1e10]: Please enter your username to identify your account to reset your password
+    - generic [ref=f1e12]:
+      - generic [ref=f1e13]:
+        - generic [ref=f1e14]: 
+        - generic [ref=f1e15]: Username
+      - textbox "Username" [ref=f1e17]
+      - generic [ref=f1e26]: Required
+    - separator [ref=f1e18]
+    - generic [ref=f1e19]:
+      - button "Cancel" [ref=f1e20] [cursor=pointer]
+      - button "Reset Password" [active] [ref=f1e21] [cursor=pointer]
+  - generic [ref=f1e22]:
+    - paragraph [ref=f1e23]: OrangeHRM OS 5.9.1
+    - paragraph [ref=f1e24]:
+      - text: © 2005 - 2026
+      - link "OrangeHRM, Inc" [ref=f1e25] [cursor=pointer]:
+        - /url: http://www.orangehrm.com
+      - text: . All rights reserved.

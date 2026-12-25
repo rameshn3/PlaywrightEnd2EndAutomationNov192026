@@ -236,5 +236,756 @@
     4570
    ]
   }
+ },
+ {
+  "time": 1797562003306,
+  "duration": 22157.709000000003,
+  "passed": 5,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 5,
+  "tests": {
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle simple alert": [
+    "p",
+    13632
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with ok": [
+    "p",
+    13094
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with cancel": [
+    "p",
+    12808
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with input": [
+    "p",
+    13632
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with cancel": [
+    "p",
+    13862
+   ]
+  }
+ },
+ {
+  "time": 1797563502520,
+  "duration": 21032.786,
+  "passed": 6,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 7,
+  "tests": {
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle simple alert": [
+    "p",
+    13946
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with ok": [
+    "p",
+    14281
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with cancel": [
+    "p",
+    14150
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with input": [
+    "p",
+    14209
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with cancel": [
+    "p",
+    13051
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle iframe and verify content": [
+    "f",
+    4756
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle normal frames": [
+    "p",
+    4474
+   ]
+  }
+ },
+ {
+  "time": 1797563765758,
+  "duration": 12355.973,
+  "passed": 6,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 7,
+  "tests": {
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle simple alert": [
+    "p",
+    4754
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with ok": [
+    "p",
+    5161
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with cancel": [
+    "p",
+    5087
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with input": [
+    "p",
+    5471
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with cancel": [
+    "p",
+    4653
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle iframe and verify content": [
+    "f",
+    5250
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle normal frames": [
+    "p",
+    4020
+   ]
+  }
+ },
+ {
+  "time": 1797819359333,
+  "duration": 20890.587000000003,
+  "passed": 7,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 7,
+  "tests": {
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle simple alert": [
+    "p",
+    13457
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with ok": [
+    "p",
+    14183
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with cancel": [
+    "p",
+    13418
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with input": [
+    "p",
+    13997
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with cancel": [
+    "p",
+    14020
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle iframe and verify content": [
+    "p",
+    4665
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle normal frames": [
+    "p",
+    4318
+   ]
+  }
+ },
+ {
+  "time": 1797821230413,
+  "duration": 23079.376,
+  "passed": 8,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 8,
+  "tests": {
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle simple alert": [
+    "p",
+    14365
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with ok": [
+    "p",
+    13532
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with cancel": [
+    "p",
+    15017
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with input": [
+    "p",
+    14275
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with cancel": [
+    "p",
+    14176
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle iframe and verify content": [
+    "p",
+    6213
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle normal frames": [
+    "p",
+    4552
+   ],
+   "chromium::tests/herokuapp/handleMultipleWindows.spec.ts::Handle Multiple Windows › should handle multiple windows": [
+    "p",
+    4312
+   ]
+  }
+ },
+ {
+  "time": 1797822906868,
+  "duration": 22253.322,
+  "passed": 9,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 10,
+  "tests": {
+   "chromium::tests/herokuapp/fileUpload.spec.ts::Handle file upload › should upload a single file": [
+    "p",
+    14458
+   ],
+   "chromium::tests/herokuapp/fileUpload.spec.ts::Handle file upload › should upload multiple file": [
+    "s",
+    0
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle simple alert": [
+    "p",
+    13964
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with ok": [
+    "p",
+    13451
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with cancel": [
+    "p",
+    13689
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with input": [
+    "p",
+    12936
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with cancel": [
+    "p",
+    4090
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle iframe and verify content": [
+    "p",
+    6014
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle normal frames": [
+    "p",
+    4872
+   ],
+   "chromium::tests/herokuapp/handleMultipleWindows.spec.ts::Handle Multiple Windows › should handle multiple windows": [
+    "p",
+    4483
+   ]
+  }
+ },
+ {
+  "time": 1797906359329,
+  "duration": 40486.702,
+  "passed": 8,
+  "failed": 2,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 11,
+  "tests": {
+   "chromium::tests/herokuapp/downloadFile.spec.ts::Handle File Download Tests › should download a file": [
+    "f",
+    12571
+   ],
+   "chromium::tests/herokuapp/fileUpload.spec.ts::Handle file upload › should upload a single file": [
+    "p",
+    24550
+   ],
+   "chromium::tests/herokuapp/fileUpload.spec.ts::Handle file upload › should upload multiple file": [
+    "s",
+    0
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle simple alert": [
+    "p",
+    12305
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with ok": [
+    "p",
+    13740
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with cancel": [
+    "p",
+    14175
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with input": [
+    "p",
+    10916
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with cancel": [
+    "p",
+    10402
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle iframe and verify content": [
+    "f",
+    21846
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle normal frames": [
+    "p",
+    20338
+   ],
+   "chromium::tests/herokuapp/handleMultipleWindows.spec.ts::Handle Multiple Windows › should handle multiple windows": [
+    "p",
+    6377
+   ]
+  }
+ },
+ {
+  "time": 1797906777837,
+  "duration": 14359,
+  "passed": 10,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 11,
+  "tests": {
+   "chromium::tests/herokuapp/downloadFile.spec.ts::Handle File Download Tests › should download a file": [
+    "p",
+    6084
+   ],
+   "chromium::tests/herokuapp/fileUpload.spec.ts::Handle file upload › should upload a single file": [
+    "p",
+    5309
+   ],
+   "chromium::tests/herokuapp/fileUpload.spec.ts::Handle file upload › should upload multiple file": [
+    "s",
+    0
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle simple alert": [
+    "p",
+    4818
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with ok": [
+    "p",
+    5349
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with cancel": [
+    "p",
+    5595
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with input": [
+    "p",
+    4490
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with cancel": [
+    "p",
+    4447
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle iframe and verify content": [
+    "p",
+    6238
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle normal frames": [
+    "p",
+    4813
+   ],
+   "chromium::tests/herokuapp/handleMultipleWindows.spec.ts::Handle Multiple Windows › should handle multiple windows": [
+    "p",
+    4306
+   ]
+  }
+ },
+ {
+  "time": 1797908001102,
+  "duration": 25654.305,
+  "passed": 12,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 13,
+  "tests": {
+   "chromium::tests/herokuapp/downloadFile.spec.ts::Handle File Download Tests › should download a file": [
+    "p",
+    14588
+   ],
+   "chromium::tests/herokuapp/dragAndDrop.spec.ts::Handle drag and drop Tests › should perform drag and drop": [
+    "p",
+    13756
+   ],
+   "chromium::tests/herokuapp/dragAndDrop.spec.ts::Handle drag and drop Tests › should perform drag and drop using mouse events": [
+    "p",
+    13786
+   ],
+   "chromium::tests/herokuapp/fileUpload.spec.ts::Handle file upload › should upload a single file": [
+    "p",
+    13895
+   ],
+   "chromium::tests/herokuapp/fileUpload.spec.ts::Handle file upload › should upload multiple file": [
+    "s",
+    0
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle simple alert": [
+    "p",
+    13991
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with ok": [
+    "p",
+    4770
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with cancel": [
+    "p",
+    4344
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with input": [
+    "p",
+    4990
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with cancel": [
+    "p",
+    4727
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle iframe and verify content": [
+    "p",
+    6304
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle normal frames": [
+    "p",
+    4609
+   ],
+   "chromium::tests/herokuapp/handleMultipleWindows.spec.ts::Handle Multiple Windows › should handle multiple windows": [
+    "p",
+    3891
+   ]
+  }
+ },
+ {
+  "time": 1797993086750,
+  "duration": 28892.123,
+  "passed": 13,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 15,
+  "tests": {
+   "chromium::tests/herokuapp/downloadFile.spec.ts::Handle File Download Tests › should download a file": [
+    "f",
+    24081
+   ],
+   "chromium::tests/herokuapp/dragAndDrop.spec.ts::Handle drag and drop Tests › should perform drag and drop": [
+    "p",
+    14128
+   ],
+   "chromium::tests/herokuapp/dragAndDrop.spec.ts::Handle drag and drop Tests › should perform drag and drop using mouse events": [
+    "p",
+    13099
+   ],
+   "chromium::tests/herokuapp/fileUpload.spec.ts::Handle file upload › should upload a single file": [
+    "p",
+    13243
+   ],
+   "chromium::tests/herokuapp/fileUpload.spec.ts::Handle file upload › should upload multiple file": [
+    "s",
+    0
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle simple alert": [
+    "p",
+    13823
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with ok": [
+    "p",
+    3733
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with cancel": [
+    "p",
+    3814
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with input": [
+    "p",
+    3805
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with cancel": [
+    "p",
+    3978
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle iframe and verify content": [
+    "p",
+    6026
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle normal frames": [
+    "p",
+    4400
+   ],
+   "chromium::tests/herokuapp/handleMultipleWindows.spec.ts::Handle Multiple Windows › should handle multiple windows": [
+    "p",
+    4637
+   ],
+   "chromium::tests/herokuapp/keyboardActions.spec.ts::Handle keyboard actions Tests › keyboard actions test": [
+    "p",
+    5015
+   ],
+   "chromium::tests/herokuapp/keyboardActions.spec.ts::Handle keyboard actions Tests › should perform shortcut example test": [
+    "p",
+    3921
+   ]
+  }
+ },
+ {
+  "time": 1797993286793,
+  "duration": 16708.297000000002,
+  "passed": 13,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 15,
+  "tests": {
+   "chromium::tests/herokuapp/downloadFile.spec.ts::Handle File Download Tests › should download a file": [
+    "p",
+    6575
+   ],
+   "chromium::tests/herokuapp/dragAndDrop.spec.ts::Handle drag and drop Tests › should perform drag and drop": [
+    "p",
+    5249
+   ],
+   "chromium::tests/herokuapp/dragAndDrop.spec.ts::Handle drag and drop Tests › should perform drag and drop using mouse events": [
+    "p",
+    5104
+   ],
+   "chromium::tests/herokuapp/fileUpload.spec.ts::Handle file upload › should upload a single file": [
+    "p",
+    5458
+   ],
+   "chromium::tests/herokuapp/fileUpload.spec.ts::Handle file upload › should upload multiple file": [
+    "s",
+    0
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle simple alert": [
+    "p",
+    4907
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with ok": [
+    "p",
+    4011
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle confirm alert with cancel": [
+    "p",
+    4160
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with input": [
+    "p",
+    4222
+   ],
+   "chromium::tests/herokuapp/handleAlerts.spec.ts::Handle Alerts Tests › should handle prompt alert with cancel": [
+    "p",
+    4350
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle iframe and verify content": [
+    "p",
+    5725
+   ],
+   "chromium::tests/herokuapp/handleFrames.spec.ts::Handle Frames Tests › should handle normal frames": [
+    "p",
+    4693
+   ],
+   "chromium::tests/herokuapp/handleMultipleWindows.spec.ts::Handle Multiple Windows › should handle multiple windows": [
+    "p",
+    4420
+   ],
+   "chromium::tests/herokuapp/keyboardActions.spec.ts::Handle keyboard actions Tests › keyboard actions test": [
+    "f",
+    4748
+   ],
+   "chromium::tests/herokuapp/keyboardActions.spec.ts::Handle keyboard actions Tests › should perform shortcut example test": [
+    "p",
+    4246
+   ]
+  }
+ },
+ {
+  "time": 1798168328204,
+  "duration": 1797.184999999823,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 0,
+  "tests": {}
+ },
+ {
+  "time": 1798168341776,
+  "duration": 1454.3270000000484,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 0,
+  "tests": {}
+ },
+ {
+  "time": 1798168387925,
+  "duration": 50291.45799999987,
+  "passed": 4,
+  "failed": 3,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 7,
+  "tests": {
+   "chromium::tests/orangehrm/auth-password-reset-required.spec.ts::Authentication and password recovery › Validate required username on password reset": [
+    "p",
+    18741
+   ],
+   "chromium::tests/orangehrm/auth-valid-login.spec.ts::Authentication and password recovery › Log in with the supplied valid demo credentials": [
+    "f",
+    35592
+   ],
+   "chromium::tests/orangehrm/dashboard-sidebar-search.spec.ts::Dashboard and navigation › Search and clear the side navigation": [
+    "p",
+    22265
+   ],
+   "chromium::tests/orangehrm/dashboard-time-punch.spec.ts::Dashboard and navigation › Punch in and out from the dashboard time widget": [
+    "p",
+    41603
+   ],
+   "chromium::tests/orangehrm/dashboard-widgets-quick-launch.spec.ts::Dashboard and navigation › Load dashboard widgets and quick-launch actions": [
+    "p",
+    37275
+   ],
+   "chromium::tests/orangehrm/pim-add-employee.spec.ts::PIM employee records › Add an employee with valid required details": [
+    "f",
+    20349
+   ],
+   "chromium::tests/orangehrm/pim-employee-search.spec.ts::PIM employee records › Search employees by ID, show no match, and reset the filters": [
+    "f",
+    23209
+   ]
+  }
+ },
+ {
+  "time": 1798168501425,
+  "duration": 23202.851000000024,
+  "passed": 1,
+  "failed": 2,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 3,
+  "tests": {
+   "chromium::tests/orangehrm/auth-valid-login.spec.ts::Authentication and password recovery › Log in with the supplied valid demo credentials": [
+    "p",
+    8596
+   ],
+   "chromium::tests/orangehrm/pim-add-employee.spec.ts::PIM employee records › Add an employee with valid required details": [
+    "f",
+    19421
+   ],
+   "chromium::tests/orangehrm/pim-employee-search.spec.ts::PIM employee records › Search employees by ID, show no match, and reset the filters": [
+    "f",
+    13657
+   ]
+  }
+ },
+ {
+  "time": 1798168548582,
+  "duration": 40213.33799999999,
+  "passed": 5,
+  "failed": 2,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 7,
+  "tests": {
+   "chromium::tests/orangehrm/auth-password-reset-required.spec.ts::Authentication and password recovery › Validate required username on password reset": [
+    "p",
+    5861
+   ],
+   "chromium::tests/orangehrm/auth-valid-login.spec.ts::Authentication and password recovery › Log in with the supplied valid demo credentials": [
+    "p",
+    11701
+   ],
+   "chromium::tests/orangehrm/dashboard-sidebar-search.spec.ts::Dashboard and navigation › Search and clear the side navigation": [
+    "p",
+    11434
+   ],
+   "chromium::tests/orangehrm/dashboard-time-punch.spec.ts::Dashboard and navigation › Punch in and out from the dashboard time widget": [
+    "p",
+    37593
+   ],
+   "chromium::tests/orangehrm/dashboard-widgets-quick-launch.spec.ts::Dashboard and navigation › Load dashboard widgets and quick-launch actions": [
+    "p",
+    34662
+   ],
+   "chromium::tests/orangehrm/pim-add-employee.spec.ts::PIM employee records › Add an employee with valid required details": [
+    "f",
+    28102
+   ],
+   "chromium::tests/orangehrm/pim-employee-search.spec.ts::PIM employee records › Search employees by ID, show no match, and reset the filters": [
+    "f",
+    23414
+   ]
+  }
+ },
+ {
+  "time": 1798168623149,
+  "duration": 27143.24599999981,
+  "passed": 1,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 2,
+  "tests": {
+   "chromium::tests/orangehrm/pim-add-employee.spec.ts::PIM employee records › Add an employee with valid required details": [
+    "f",
+    24305
+   ],
+   "chromium::tests/orangehrm/pim-employee-search.spec.ts::PIM employee records › Search employees by ID, show no match, and reset the filters": [
+    "p",
+    12384
+   ]
+  }
+ },
+ {
+  "time": 1798168704958,
+  "duration": 19364.893999999855,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/orangehrm/pim-add-employee.spec.ts::PIM employee records › Add an employee with valid required details": [
+    "p",
+    16947
+   ]
+  }
+ },
+ {
+  "time": 1798168730958,
+  "duration": 43063.24300000002,
+  "passed": 7,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 7,
+  "tests": {
+   "chromium::tests/orangehrm/auth-password-reset-required.spec.ts::Authentication and password recovery › Validate required username on password reset": [
+    "p",
+    10124
+   ],
+   "chromium::tests/orangehrm/auth-valid-login.spec.ts::Authentication and password recovery › Log in with the supplied valid demo credentials": [
+    "p",
+    16573
+   ],
+   "chromium::tests/orangehrm/dashboard-sidebar-search.spec.ts::Dashboard and navigation › Search and clear the side navigation": [
+    "p",
+    17862
+   ],
+   "chromium::tests/orangehrm/dashboard-time-punch.spec.ts::Dashboard and navigation › Punch in and out from the dashboard time widget": [
+    "p",
+    39696
+   ],
+   "chromium::tests/orangehrm/dashboard-widgets-quick-launch.spec.ts::Dashboard and navigation › Load dashboard widgets and quick-launch actions": [
+    "p",
+    38430
+   ],
+   "chromium::tests/orangehrm/pim-add-employee.spec.ts::PIM employee records › Add an employee with valid required details": [
+    "p",
+    28745
+   ],
+   "chromium::tests/orangehrm/pim-employee-search.spec.ts::PIM employee records › Search employees by ID, show no match, and reset the filters": [
+    "p",
+    17266
+   ]
+  }
  }
 ]

@@ -32,7 +32,7 @@ export default defineConfig({
     ['list'], 
     ['junit', { outputFile: 'playwright-report/junit.xml' }], 
    ['reporting-labs',reportingLabs],
-   ['allure-playwright', { outputFolder: 'playwright-report/allure-results' }]
+   ['allure-playwright']
   ],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {

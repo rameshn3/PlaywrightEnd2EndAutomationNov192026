@@ -1,0 +1,40 @@
+- generic [ref=f15e4]:
+  - generic [ref=f15e6]:
+    - img "company-branding" [ref=f15e8]
+    - generic [ref=f15e9]:
+      - heading "Login" [level=5] [ref=f15e10]
+      - generic [ref=f15e11]:
+        - generic [ref=f15e13]:
+          - paragraph [ref=f15e14]: "Username : Admin"
+          - paragraph [ref=f15e15]: "Password : admin123"
+        - generic [ref=f15e16]:
+          - generic [ref=f15e18]:
+            - generic [ref=f15e19]:
+              - generic [ref=f15e20]: 
+              - generic [ref=f15e21]: Username
+            - textbox "Username" [active] [ref=f15e23]
+          - generic [ref=f15e25]:
+            - generic [ref=f15e26]:
+              - generic [ref=f15e27]: 
+              - generic [ref=f15e28]: Password
+            - textbox "Password" [ref=f15e30]
+          - button "Login" [ref=f15e32] [cursor=pointer]
+          - paragraph [ref=f15e34] [cursor=pointer]: Forgot your password?
+      - generic [ref=f15e35]:
+        - generic [ref=f15e36]:
+          - link [ref=f15e37] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/orangehrm/mycompany/
+          - link [ref=f15e40] [cursor=pointer]:
+            - /url: https://www.facebook.com/OrangeHRM/
+          - link [ref=f15e43] [cursor=pointer]:
+            - /url: https://twitter.com/orangehrm?lang=en
+          - link [ref=f15e46] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/OrangeHRMInc
+        - generic [ref=f15e49]:
+          - paragraph [ref=f15e50]: OrangeHRM OS 5.9.1
+          - paragraph [ref=f15e51]:
+            - text: © 2005 - 2026
+            - link "OrangeHRM, Inc" [ref=f15e52] [cursor=pointer]:
+              - /url: http://www.orangehrm.com
+            - text: . All rights reserved.
+  - img "orangehrm-logo" [ref=f15e54]

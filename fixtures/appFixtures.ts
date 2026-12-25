@@ -3,12 +3,14 @@ import {LoginPage} from '../pages/loginPage';
 import {CartPage} from '../pages/cartPage';
 import {CheckoutPage} from '../pages/checkoutPage';
 import {ProductPage} from '../pages/productPage';
+import {HerokuAppPage} from '../pages/herokuAppPage';
 
 type pageFixtures = {
     loginPage: LoginPage;
     cartPage: CartPage;
     checkoutPage: CheckoutPage;
     productPage: ProductPage;
+    herokuAppPage: HerokuAppPage;
 };
 
 export const test = base.extend<pageFixtures>({
@@ -23,6 +25,9 @@ export const test = base.extend<pageFixtures>({
     },
     productPage: async ({page}, use) => {
         await use(new ProductPage(page));
+    },
+    herokuAppPage: async ({page}, use) => {
+        await use(new HerokuAppPage(page));
     }
 });
 

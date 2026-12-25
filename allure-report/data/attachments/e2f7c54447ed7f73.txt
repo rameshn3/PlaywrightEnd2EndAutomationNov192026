@@ -1,0 +1,2 @@
+Downloaded file path: C:\playwright-ts\playwright-end-2-end-framework-Nov-16-2026\test-results\.playwright-artifacts-0\afac24df-2897-4709-a400-f99a00e2dde2
+File saved to: testdata/downloadedFiles/adam-paper.pdf

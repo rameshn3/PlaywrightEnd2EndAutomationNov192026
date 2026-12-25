@@ -1,0 +1,101 @@
+- generic [ref=f13e3]:
+  - generic:
+    - complementary [ref=f13e4]:
+      - navigation "Sidepanel" [ref=f13e5]:
+        - generic [ref=f13e6]:
+          - link [ref=f13e7] [cursor=pointer]:
+            - /url: https://www.orangehrm.com/
+            - img "client brand banner" [ref=f13e9]
+          - text: 
+        - generic [ref=f13e10]:
+          - generic [ref=f13e11]:
+            - generic [ref=f13e12]:
+              - textbox "Search" [ref=f13e15]
+              - button "" [ref=f13e16] [cursor=pointer]
+            - separator [ref=f13e18]
+          - list [ref=f13e19]:
+            - listitem [ref=f13e20]:
+              - link "Admin" [ref=f13e21] [cursor=pointer]:
+                - /url: /web/index.php/admin/viewAdminModule
+            - listitem [ref=f13e25]:
+              - link "PIM" [ref=f13e26] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewPimModule
+            - listitem [ref=f13e41]:
+              - link "Leave" [ref=f13e42] [cursor=pointer]:
+                - /url: /web/index.php/leave/viewLeaveModule
+            - listitem [ref=f13e46]:
+              - link "Time" [ref=f13e47] [cursor=pointer]:
+                - /url: /web/index.php/time/viewTimeModule
+            - listitem [ref=f13e54]:
+              - link "Recruitment" [ref=f13e55] [cursor=pointer]:
+                - /url: /web/index.php/recruitment/viewRecruitmentModule
+            - listitem [ref=f13e62]:
+              - link "My Info" [ref=f13e63] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewMyDetails
+            - listitem [ref=f13e70]:
+              - link "Performance" [ref=f13e71] [cursor=pointer]:
+                - /url: /web/index.php/performance/viewPerformanceModule
+            - listitem [ref=f13e80]:
+              - link "Dashboard" [ref=f13e81] [cursor=pointer]:
+                - /url: /web/index.php/dashboard/index
+            - listitem [ref=f13e85]:
+              - link "Directory" [ref=f13e86] [cursor=pointer]:
+                - /url: /web/index.php/directory/viewDirectory
+            - listitem [ref=f13e90]:
+              - link "Maintenance" [ref=f13e91] [cursor=pointer]:
+                - /url: /web/index.php/maintenance/viewMaintenanceModule
+            - listitem [ref=f13e96]:
+              - link "Claim" [ref=f13e97] [cursor=pointer]:
+                - /url: /web/index.php/claim/viewClaimModule
+            - listitem [ref=f13e105]:
+              - link "Buzz" [ref=f13e106] [cursor=pointer]:
+                - /url: /web/index.php/buzz/viewBuzz
+    - banner [ref=f13e110]:
+      - generic [ref=f13e111]:
+        - generic [ref=f13e112]:
+          - text: 
+          - heading "Buzz" [level=6] [ref=f13e114]
+        - link [ref=f13e116]:
+          - /url: https://orangehrm.com/open-source/upgrade-to-advanced
+          - button "Upgrade" [ref=f13e117] [cursor=pointer]
+        - list [ref=f13e123]:
+          - listitem [ref=f13e124]:
+            - generic [ref=f13e125] [cursor=pointer]:
+              - img "profile picture" [ref=f13e126]
+              - paragraph [ref=f13e127]: Marlen Frami
+              - generic [ref=f13e128]: 
+      - navigation "Topbar Menu" [ref=f13e130]:
+        - list [ref=f13e131]:
+          - button "" [ref=f13e133] [cursor=pointer]
+  - generic [ref=f13e135]:
+    - generic [ref=f13e137]:
+      - generic [ref=f13e139]:
+        - paragraph [ref=f13e140]: Buzz Newsfeed
+        - generic [ref=f13e141]:
+          - generic [ref=f13e142]:
+            - img "profile picture" [ref=f13e144]
+            - generic [ref=f13e147]:
+              - textbox "What's on your mind?" [ref=f13e148]
+              - button "Post" [ref=f13e150] [cursor=pointer]
+          - separator [ref=f13e151]
+          - generic [ref=f13e152]:
+            - button "Share Photos" [ref=f13e153] [cursor=pointer]
+            - button "Share Video" [ref=f13e155] [cursor=pointer]
+        - generic [ref=f13e157]:
+          - button " Most Recent Posts" [ref=f13e158] [cursor=pointer]:
+            - generic [ref=f13e159]: 
+            - text: Most Recent Posts
+          - button " Most Liked Posts" [ref=f13e160] [cursor=pointer]:
+            - generic [ref=f13e161]: 
+            - text: Most Liked Posts
+          - button " Most Commented Posts" [ref=f13e162] [cursor=pointer]:
+            - generic [ref=f13e163]: 
+            - text: Most Commented Posts
+      - paragraph [ref=f13e168]: Upcoming Anniversaries
+    - generic [ref=f13e169]:
+      - paragraph [ref=f13e170]: OrangeHRM OS 5.9.1
+      - paragraph [ref=f13e171]:
+        - text: © 2005 - 2026
+        - link "OrangeHRM, Inc" [ref=f13e172] [cursor=pointer]:
+          - /url: http://www.orangehrm.com
+        - text: . All rights reserved.
