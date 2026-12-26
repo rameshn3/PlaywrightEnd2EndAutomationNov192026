@@ -1,1 +1,0 @@
-{"t":1798266779785,"kind":"request","method":"POST","url":"https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=TOKEN","status":401,"text":"Unauthorized"}
