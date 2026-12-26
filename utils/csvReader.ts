@@ -1,6 +1,6 @@
 import fs from 'fs';
 import {parse} from 'csv-parse/sync';
-import path from 'path/win32';
+import path from 'path';
 
 export function readCSVData<T>(filePath: string): T[] {
 
