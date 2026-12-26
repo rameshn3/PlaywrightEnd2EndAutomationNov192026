@@ -57,8 +57,6 @@ jobs:
 
     needs:
       - ui-tests
-      - api-tests
-      - heroku-tests
 
     if: always()
 

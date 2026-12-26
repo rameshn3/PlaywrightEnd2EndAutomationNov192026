@@ -1,0 +1,373 @@
+- generic [ref=f14e3]:
+  - generic:
+    - complementary [ref=f14e4]:
+      - navigation "Sidepanel" [ref=f14e5]:
+        - generic [ref=f14e6]:
+          - link [ref=f14e7] [cursor=pointer]:
+            - /url: https://www.orangehrm.com/
+            - img "client brand banner" [ref=f14e9]
+          - text: 
+        - generic [ref=f14e10]:
+          - generic [ref=f14e11]:
+            - generic [ref=f14e12]:
+              - textbox "Search" [ref=f14e15]
+              - button "" [ref=f14e16] [cursor=pointer]
+            - separator [ref=f14e18]
+          - list [ref=f14e19]:
+            - listitem [ref=f14e20]:
+              - link "Admin" [ref=f14e21] [cursor=pointer]:
+                - /url: /web/index.php/admin/viewAdminModule
+            - listitem [ref=f14e25]:
+              - link "PIM" [ref=f14e26] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewPimModule
+            - listitem [ref=f14e41]:
+              - link "Leave" [ref=f14e42] [cursor=pointer]:
+                - /url: /web/index.php/leave/viewLeaveModule
+            - listitem [ref=f14e46]:
+              - link "Time" [ref=f14e47] [cursor=pointer]:
+                - /url: /web/index.php/time/viewTimeModule
+            - listitem [ref=f14e54]:
+              - link "Recruitment" [ref=f14e55] [cursor=pointer]:
+                - /url: /web/index.php/recruitment/viewRecruitmentModule
+            - listitem [ref=f14e62]:
+              - link "My Info" [ref=f14e63] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewMyDetails
+            - listitem [ref=f14e70]:
+              - link "Performance" [ref=f14e71] [cursor=pointer]:
+                - /url: /web/index.php/performance/viewPerformanceModule
+            - listitem [ref=f14e80]:
+              - link "Dashboard" [ref=f14e81] [cursor=pointer]:
+                - /url: /web/index.php/dashboard/index
+            - listitem [ref=f14e85]:
+              - link "Directory" [ref=f14e86] [cursor=pointer]:
+                - /url: /web/index.php/directory/viewDirectory
+            - listitem [ref=f14e90]:
+              - link "Maintenance" [ref=f14e91] [cursor=pointer]:
+                - /url: /web/index.php/maintenance/viewMaintenanceModule
+            - listitem [ref=f14e96]:
+              - link "Claim" [ref=f14e97] [cursor=pointer]:
+                - /url: /web/index.php/claim/viewClaimModule
+            - listitem [ref=f14e105]:
+              - link "Buzz" [ref=f14e106] [cursor=pointer]:
+                - /url: /web/index.php/buzz/viewBuzz
+    - banner [ref=f14e110]:
+      - generic [ref=f14e111]:
+        - generic [ref=f14e112]:
+          - text: 
+          - generic [ref=f14e113]:
+            - heading "Admin" [level=6] [ref=f14e114]
+            - heading "/ User Management" [level=6] [ref=f14e115]
+        - link [ref=f14e117]:
+          - /url: https://orangehrm.com/open-source/upgrade-to-advanced
+          - button "Upgrade" [ref=f14e118] [cursor=pointer]
+        - list [ref=f14e124]:
+          - listitem [ref=f14e125]:
+            - generic [ref=f14e126] [cursor=pointer]:
+              - img "profile picture" [ref=f14e127]
+              - paragraph [ref=f14e128]: Marlen Frami
+              - generic [ref=f14e129]: 
+            - menu [ref=f14e595]:
+              - listitem [ref=f14e596]:
+                - menuitem "About" [ref=f14e597] [cursor=pointer]
+              - listitem [ref=f14e598]:
+                - menuitem "Support" [ref=f14e599] [cursor=pointer]
+              - listitem [ref=f14e600]:
+                - menuitem "Change Password" [ref=f14e601] [cursor=pointer]
+              - listitem [ref=f14e602]:
+                - menuitem "Logout" [ref=f14e603] [cursor=pointer]
+      - navigation "Topbar Menu" [ref=f14e131]:
+        - list [ref=f14e132]:
+          - listitem [ref=f14e133] [cursor=pointer]:
+            - generic [ref=f14e134]:
+              - text: User Management
+              - generic [ref=f14e135]: 
+          - listitem [ref=f14e136] [cursor=pointer]:
+            - generic [ref=f14e137]:
+              - text: Job
+              - generic [ref=f14e138]: 
+          - listitem [ref=f14e139] [cursor=pointer]:
+            - generic [ref=f14e140]:
+              - text: Organization
+              - generic [ref=f14e141]: 
+          - listitem [ref=f14e142] [cursor=pointer]:
+            - generic [ref=f14e143]:
+              - text: Qualifications
+              - generic [ref=f14e144]: 
+          - listitem [ref=f14e145] [cursor=pointer]:
+            - link "Nationalities" [ref=f14e146]:
+              - /url: "#"
+          - listitem [ref=f14e147] [cursor=pointer]:
+            - link "Corporate Branding" [ref=f14e148]:
+              - /url: "#"
+          - listitem [ref=f14e149] [cursor=pointer]:
+            - generic [ref=f14e150]:
+              - text: Configuration
+              - generic [ref=f14e151]: 
+          - button "" [ref=f14e153] [cursor=pointer]
+  - generic [ref=f14e155]:
+    - generic [ref=f14e157]:
+      - generic [ref=f14e158]:
+        - generic [ref=f14e159]:
+          - heading "System Users" [level=5] [ref=f14e161]
+          - button "" [ref=f14e164] [cursor=pointer]
+        - separator [ref=f14e166]
+        - generic [ref=f14e168]:
+          - generic [ref=f14e170]:
+            - generic [ref=f14e172]:
+              - generic [ref=f14e173]: Username
+              - textbox [ref=f14e176]
+            - generic [ref=f14e178]:
+              - generic [ref=f14e179]: User Role
+              - generic [ref=f14e183] [cursor=pointer]:
+                - generic [ref=f14e184]: "-- Select --"
+                - generic [ref=f14e185]: 
+            - generic [ref=f14e188]:
+              - generic [ref=f14e189]: Employee Name
+              - textbox "Type for hints..." [ref=f14e194]
+            - generic [ref=f14e196]:
+              - generic [ref=f14e197]: Status
+              - generic [ref=f14e201] [cursor=pointer]:
+                - generic [ref=f14e202]: "-- Select --"
+                - generic [ref=f14e203]: 
+          - separator [ref=f14e205]
+          - generic [ref=f14e206]:
+            - button "Reset" [ref=f14e207] [cursor=pointer]
+            - button "Search" [ref=f14e208] [cursor=pointer]
+      - generic [ref=f14e209]:
+        - button " Add" [ref=f14e211] [cursor=pointer]:
+          - generic [ref=f14e212]: 
+          - text: Add
+        - generic [ref=f14e223]:
+          - separator [ref=f14e224]
+          - generic [ref=f14e225]: (15) Records Found
+        - table [ref=f14e214]:
+          - rowgroup [ref=f14e227]:
+            - row [ref=f14e228]:
+              - columnheader "" [ref=f14e229]:
+                - generic [ref=f14e231] [cursor=pointer]:
+                  - checkbox "" [ref=f14e232]
+                  - generic [ref=f14e233]: 
+              - columnheader "Username " [ref=f14e235]:
+                - text: Username
+                - generic [ref=f14e236]:
+                  - generic [ref=f14e237] [cursor=pointer]: 
+                  - text:  
+              - columnheader "User Role " [ref=f14e238]:
+                - text: User Role
+                - generic [ref=f14e239]:
+                  - generic [ref=f14e240] [cursor=pointer]: 
+                  - text:  
+              - columnheader "Employee Name " [ref=f14e241]:
+                - text: Employee Name
+                - generic [ref=f14e242]:
+                  - generic [ref=f14e243] [cursor=pointer]: 
+                  - text:  
+              - columnheader "Status " [ref=f14e244]:
+                - text: Status
+                - generic [ref=f14e245]:
+                  - generic [ref=f14e246] [cursor=pointer]: 
+                  - text:  
+              - columnheader "Actions" [ref=f14e247]
+          - rowgroup [ref=f14e248]:
+            - row [ref=f14e250]:
+              - cell "" [ref=f14e251]:
+                - generic [ref=f14e254] [cursor=pointer]:
+                  - checkbox "" [ref=f14e255]
+                  - generic [ref=f14e256]: 
+              - cell "0dda382" [ref=f14e258]
+              - cell "ESS" [ref=f14e260]
+              - cell "Marlen Frami" [ref=f14e262]
+              - cell "Enabled" [ref=f14e264]
+              - cell [ref=f14e266]:
+                - generic [ref=f14e267]:
+                  - button "" [ref=f14e268] [cursor=pointer]
+                  - button "" [ref=f14e270] [cursor=pointer]
+            - row [ref=f14e273]:
+              - cell "" [ref=f14e274]:
+                - generic [ref=f14e278]:
+                  - checkbox "" [ref=f14e279]
+                  - generic [ref=f14e280]: 
+              - cell "Admin" [ref=f14e282]
+              - cell "Admin" [ref=f14e284]
+              - cell "Marlen Frami" [ref=f14e286]
+              - cell "Enabled" [ref=f14e288]
+              - cell [ref=f14e290]:
+                - generic [ref=f14e291]:
+                  - button "" [ref=f14e292] [cursor=pointer]
+                  - button "" [ref=f14e294] [cursor=pointer]
+            - row [ref=f14e297]:
+              - cell "" [ref=f14e298]:
+                - generic [ref=f14e301] [cursor=pointer]:
+                  - checkbox "" [ref=f14e302]
+                  - generic [ref=f14e303]: 
+              - cell "BuftbYVg" [ref=f14e305]
+              - cell "ESS" [ref=f14e307]
+              - cell "Rolando Kohler" [ref=f14e309]
+              - cell "Enabled" [ref=f14e311]
+              - cell [ref=f14e313]:
+                - generic [ref=f14e314]:
+                  - button "" [ref=f14e315] [cursor=pointer]
+                  - button "" [ref=f14e317] [cursor=pointer]
+            - row [ref=f14e320]:
+              - cell "" [ref=f14e321]:
+                - generic [ref=f14e324] [cursor=pointer]:
+                  - checkbox "" [ref=f14e325]
+                  - generic [ref=f14e326]: 
+              - cell "FMLName1" [ref=f14e328]
+              - cell "ESS" [ref=f14e330]
+              - cell "FName LName" [ref=f14e332]
+              - cell "Enabled" [ref=f14e334]
+              - cell [ref=f14e336]:
+                - generic [ref=f14e337]:
+                  - button "" [ref=f14e338] [cursor=pointer]
+                  - button "" [ref=f14e340] [cursor=pointer]
+            - row [ref=f14e343]:
+              - cell "" [ref=f14e344]:
+                - generic [ref=f14e347] [cursor=pointer]:
+                  - checkbox "" [ref=f14e348]
+                  - generic [ref=f14e349]: 
+              - cell "gJzrpcHjYg" [ref=f14e351]
+              - cell "ESS" [ref=f14e353]
+              - cell "Lucie Monahan" [ref=f14e355]
+              - cell "Enabled" [ref=f14e357]
+              - cell [ref=f14e359]:
+                - generic [ref=f14e360]:
+                  - button "" [ref=f14e361] [cursor=pointer]
+                  - button "" [ref=f14e363] [cursor=pointer]
+            - row [ref=f14e366]:
+              - cell "" [ref=f14e367]:
+                - generic [ref=f14e370] [cursor=pointer]:
+                  - checkbox "" [ref=f14e371]
+                  - generic [ref=f14e372]: 
+              - cell "Gpk@00011" [ref=f14e374]
+              - cell "ESS" [ref=f14e376]
+              - cell "Ranga Akunuri" [ref=f14e378]
+              - cell "Enabled" [ref=f14e380]
+              - cell [ref=f14e382]:
+                - generic [ref=f14e383]:
+                  - button "" [ref=f14e384] [cursor=pointer]
+                  - button "" [ref=f14e386] [cursor=pointer]
+            - row [ref=f14e389]:
+              - cell "" [ref=f14e390]:
+                - generic [ref=f14e393] [cursor=pointer]:
+                  - checkbox "" [ref=f14e394]
+                  - generic [ref=f14e395]: 
+              - cell "Gpk@000111" [ref=f14e397]
+              - cell "ESS" [ref=f14e399]
+              - cell "Ranga Akunuri" [ref=f14e401]
+              - cell "Enabled" [ref=f14e403]
+              - cell [ref=f14e405]:
+                - generic [ref=f14e406]:
+                  - button "" [ref=f14e407] [cursor=pointer]
+                  - button "" [ref=f14e409] [cursor=pointer]
+            - row [ref=f14e412]:
+              - cell "" [ref=f14e413]:
+                - generic [ref=f14e416] [cursor=pointer]:
+                  - checkbox "" [ref=f14e417]
+                  - generic [ref=f14e418]: 
+              - cell "Gpk@0002" [ref=f14e420]
+              - cell "ESS" [ref=f14e422]
+              - cell "Ranga Akunuri" [ref=f14e424]
+              - cell "Enabled" [ref=f14e426]
+              - cell [ref=f14e428]:
+                - generic [ref=f14e429]:
+                  - button "" [ref=f14e430] [cursor=pointer]
+                  - button "" [ref=f14e432] [cursor=pointer]
+            - row [ref=f14e435]:
+              - cell "" [ref=f14e436]:
+                - generic [ref=f14e439] [cursor=pointer]:
+                  - checkbox "" [ref=f14e440]
+                  - generic [ref=f14e441]: 
+              - cell "Gpk@111" [ref=f14e443]
+              - cell "ESS" [ref=f14e445]
+              - cell "Ranga Akunuri" [ref=f14e447]
+              - cell "Enabled" [ref=f14e449]
+              - cell [ref=f14e451]:
+                - generic [ref=f14e452]:
+                  - button "" [ref=f14e453] [cursor=pointer]
+                  - button "" [ref=f14e455] [cursor=pointer]
+            - row [ref=f14e458]:
+              - cell "" [ref=f14e459]:
+                - generic [ref=f14e462] [cursor=pointer]:
+                  - checkbox "" [ref=f14e463]
+                  - generic [ref=f14e464]: 
+              - cell "Gpk@14" [ref=f14e466]
+              - cell "ESS" [ref=f14e468]
+              - cell "Ranga Akunuri" [ref=f14e470]
+              - cell "Enabled" [ref=f14e472]
+              - cell [ref=f14e474]:
+                - generic [ref=f14e475]:
+                  - button "" [ref=f14e476] [cursor=pointer]
+                  - button "" [ref=f14e478] [cursor=pointer]
+            - row [ref=f14e481]:
+              - cell "" [ref=f14e482]:
+                - generic [ref=f14e485] [cursor=pointer]:
+                  - checkbox "" [ref=f14e486]
+                  - generic [ref=f14e487]: 
+              - cell "shaileshs" [ref=f14e489]
+              - cell "Admin" [ref=f14e491]
+              - cell "Ravi B" [ref=f14e493]
+              - cell "Enabled" [ref=f14e495]
+              - cell [ref=f14e497]:
+                - generic [ref=f14e498]:
+                  - button "" [ref=f14e499] [cursor=pointer]
+                  - button "" [ref=f14e501] [cursor=pointer]
+            - row [ref=f14e504]:
+              - cell "" [ref=f14e505]:
+                - generic [ref=f14e508] [cursor=pointer]:
+                  - checkbox "" [ref=f14e509]
+                  - generic [ref=f14e510]: 
+              - cell "shreya" [ref=f14e512]
+              - cell "ESS" [ref=f14e514]
+              - cell "Shreya Srivastava" [ref=f14e516]
+              - cell "Enabled" [ref=f14e518]
+              - cell [ref=f14e520]:
+                - generic [ref=f14e521]:
+                  - button "" [ref=f14e522] [cursor=pointer]
+                  - button "" [ref=f14e524] [cursor=pointer]
+            - row [ref=f14e527]:
+              - cell "" [ref=f14e528]:
+                - generic [ref=f14e531] [cursor=pointer]:
+                  - checkbox "" [ref=f14e532]
+                  - generic [ref=f14e533]: 
+              - cell "test_001" [ref=f14e535]
+              - cell "Admin" [ref=f14e537]
+              - cell "Ranga Akunuri" [ref=f14e539]
+              - cell "Enabled" [ref=f14e541]
+              - cell [ref=f14e543]:
+                - generic [ref=f14e544]:
+                  - button "" [ref=f14e545] [cursor=pointer]
+                  - button "" [ref=f14e547] [cursor=pointer]
+            - row [ref=f14e550]:
+              - cell "" [ref=f14e551]:
+                - generic [ref=f14e554] [cursor=pointer]:
+                  - checkbox "" [ref=f14e555]
+                  - generic [ref=f14e556]: 
+              - cell "test_1" [ref=f14e558]
+              - cell "Admin" [ref=f14e560]
+              - cell "Ranga Akunuri" [ref=f14e562]
+              - cell "Enabled" [ref=f14e564]
+              - cell [ref=f14e566]:
+                - generic [ref=f14e567]:
+                  - button "" [ref=f14e568] [cursor=pointer]
+                  - button "" [ref=f14e570] [cursor=pointer]
+            - row [ref=f14e573]:
+              - cell "" [ref=f14e574]:
+                - generic [ref=f14e577] [cursor=pointer]:
+                  - checkbox "" [ref=f14e578]
+                  - generic [ref=f14e579]: 
+              - cell "yash123" [ref=f14e581]
+              - cell "ESS" [ref=f14e583]
+              - cell "yash shakya" [ref=f14e585]
+              - cell "Enabled" [ref=f14e587]
+              - cell [ref=f14e589]:
+                - generic [ref=f14e590]:
+                  - button "" [ref=f14e591] [cursor=pointer]
+                  - button "" [ref=f14e593] [cursor=pointer]
+    - generic [ref=f14e219]:
+      - paragraph [ref=f14e220]: OrangeHRM OS 5.9.1
+      - paragraph [ref=f14e221]:
+        - text: © 2005 - 2026
+        - link "OrangeHRM, Inc" [ref=f14e222] [cursor=pointer]:
+          - /url: http://www.orangehrm.com
+        - text: . All rights reserved.

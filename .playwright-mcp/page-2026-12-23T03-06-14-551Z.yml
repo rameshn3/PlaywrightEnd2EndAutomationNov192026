@@ -1,0 +1,154 @@
+- generic [ref=f10e3]:
+  - generic:
+    - complementary [ref=f10e4]:
+      - navigation "Sidepanel" [ref=f10e5]:
+        - generic [ref=f10e6]:
+          - link [ref=f10e7] [cursor=pointer]:
+            - /url: https://www.orangehrm.com/
+            - img "client brand banner" [ref=f10e9]
+          - text: 
+        - generic [ref=f10e10]:
+          - generic [ref=f10e11]:
+            - generic [ref=f10e12]:
+              - textbox "Search" [ref=f10e15]
+              - button "" [ref=f10e16] [cursor=pointer]
+            - separator [ref=f10e18]
+          - list [ref=f10e19]:
+            - listitem [ref=f10e20]:
+              - link "Admin" [ref=f10e21] [cursor=pointer]:
+                - /url: /web/index.php/admin/viewAdminModule
+            - listitem [ref=f10e25]:
+              - link "PIM" [ref=f10e26] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewPimModule
+            - listitem [ref=f10e41]:
+              - link "Leave" [ref=f10e42] [cursor=pointer]:
+                - /url: /web/index.php/leave/viewLeaveModule
+            - listitem [ref=f10e46]:
+              - link "Time" [ref=f10e47] [cursor=pointer]:
+                - /url: /web/index.php/time/viewTimeModule
+            - listitem [ref=f10e54]:
+              - link "Recruitment" [ref=f10e55] [cursor=pointer]:
+                - /url: /web/index.php/recruitment/viewRecruitmentModule
+            - listitem [ref=f10e62]:
+              - link "My Info" [ref=f10e63] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewMyDetails
+            - listitem [ref=f10e70]:
+              - link "Performance" [ref=f10e71] [cursor=pointer]:
+                - /url: /web/index.php/performance/viewPerformanceModule
+            - listitem [ref=f10e80]:
+              - link "Dashboard" [ref=f10e81] [cursor=pointer]:
+                - /url: /web/index.php/dashboard/index
+            - listitem [ref=f10e85]:
+              - link "Directory" [ref=f10e86] [cursor=pointer]:
+                - /url: /web/index.php/directory/viewDirectory
+            - listitem [ref=f10e90]:
+              - link "Maintenance" [ref=f10e91] [cursor=pointer]:
+                - /url: /web/index.php/maintenance/viewMaintenanceModule
+            - listitem [ref=f10e96]:
+              - link "Claim" [ref=f10e97] [cursor=pointer]:
+                - /url: /web/index.php/claim/viewClaimModule
+            - listitem [ref=f10e105]:
+              - link "Buzz" [ref=f10e106] [cursor=pointer]:
+                - /url: /web/index.php/buzz/viewBuzz
+    - banner [ref=f10e110]:
+      - generic [ref=f10e111]:
+        - generic [ref=f10e112]:
+          - text: 
+          - heading "Leave" [level=6] [ref=f10e114]
+        - link [ref=f10e116]:
+          - /url: https://orangehrm.com/open-source/upgrade-to-advanced
+          - button "Upgrade" [ref=f10e117] [cursor=pointer]
+        - list [ref=f10e123]:
+          - listitem [ref=f10e124]:
+            - generic [ref=f10e125] [cursor=pointer]:
+              - img "profile picture" [ref=f10e126]
+              - paragraph [ref=f10e127]: Marlen Frami
+              - generic [ref=f10e128]: 
+      - navigation "Topbar Menu" [ref=f10e130]:
+        - list [ref=f10e131]:
+          - listitem [ref=f10e132] [cursor=pointer]:
+            - link "Apply" [ref=f10e133]:
+              - /url: "#"
+          - listitem [ref=f10e134] [cursor=pointer]:
+            - link "My Leave" [ref=f10e135]:
+              - /url: "#"
+          - listitem [ref=f10e136] [cursor=pointer]:
+            - generic [ref=f10e137]:
+              - text: Entitlements
+              - generic [ref=f10e138]: 
+          - listitem [ref=f10e139] [cursor=pointer]:
+            - generic [ref=f10e140]:
+              - text: Reports
+              - generic [ref=f10e141]: 
+          - listitem [ref=f10e142] [cursor=pointer]:
+            - generic [ref=f10e143]:
+              - text: Configure
+              - generic [ref=f10e144]: 
+          - listitem [ref=f10e145] [cursor=pointer]:
+            - link "Leave List" [ref=f10e146]:
+              - /url: "#"
+          - listitem [ref=f10e147] [cursor=pointer]:
+            - link "Assign Leave" [ref=f10e148]:
+              - /url: "#"
+          - button "" [ref=f10e150] [cursor=pointer]
+  - generic [ref=f10e152]:
+    - generic [ref=f10e154]:
+      - generic [ref=f10e155]:
+        - generic [ref=f10e156]:
+          - heading "My Leave List" [level=5] [ref=f10e158]
+          - button "" [ref=f10e161] [cursor=pointer]
+        - separator [ref=f10e163]
+        - generic [ref=f10e165]:
+          - generic [ref=f10e167]:
+            - generic [ref=f10e169]:
+              - generic [ref=f10e170]: From Date
+              - generic [ref=f10e174]:
+                - textbox "yyyy-dd-mm" [ref=f10e175]
+                - generic [ref=f10e176] [cursor=pointer]: 
+            - generic [ref=f10e178]:
+              - generic [ref=f10e179]: To Date
+              - generic [ref=f10e183]:
+                - textbox "yyyy-dd-mm" [ref=f10e184]
+                - generic [ref=f10e185] [cursor=pointer]: 
+            - generic [ref=f10e187]:
+              - generic [ref=f10e188]: Show Leave with Status*
+              - generic [ref=f10e191]:
+                - generic [ref=f10e192] [cursor=pointer]:
+                  - generic [ref=f10e193]: Select
+                  - generic [ref=f10e194]: 
+                - generic [ref=f10e196]:
+                  - generic [ref=f10e197]:
+                    - text: Rejected
+                    - generic [ref=f10e198] [cursor=pointer]: 
+                  - generic [ref=f10e199]:
+                    - text: Cancelled
+                    - generic [ref=f10e200] [cursor=pointer]: 
+                  - generic [ref=f10e201]:
+                    - text: Pending Approval
+                    - generic [ref=f10e202] [cursor=pointer]: 
+                  - generic [ref=f10e203]:
+                    - text: Scheduled
+                    - generic [ref=f10e204] [cursor=pointer]: 
+                  - generic [ref=f10e205]:
+                    - text: Taken
+                    - generic [ref=f10e206] [cursor=pointer]: 
+            - generic [ref=f10e208]:
+              - generic [ref=f10e209]: Leave Type
+              - generic [ref=f10e213] [cursor=pointer]:
+                - generic [ref=f10e214]: "-- Select --"
+                - generic [ref=f10e215]: 
+          - separator [ref=f10e217]
+          - generic [ref=f10e218]:
+            - paragraph [ref=f10e219]: "* Required"
+            - button "Reset" [ref=f10e220] [cursor=pointer]
+            - button "Search" [ref=f10e221] [cursor=pointer]
+      - generic [ref=f10e222]:
+        - generic [ref=f10e223]: No Records Found
+        - table [ref=f10e226]
+    - generic [ref=f10e231]:
+      - paragraph [ref=f10e232]: OrangeHRM OS 5.9.1
+      - paragraph [ref=f10e233]:
+        - text: © 2005 - 2026
+        - link "OrangeHRM, Inc" [ref=f10e234] [cursor=pointer]:
+          - /url: http://www.orangehrm.com
+        - text: . All rights reserved.

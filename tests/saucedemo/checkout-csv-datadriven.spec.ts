@@ -71,13 +71,5 @@ test.describe('Checkout Page Tests', () => {
 
    
 
-    // Postcondition: Logout after every test
-    test.afterEach(async ({ loginPage, productPage }) => {
-
-        await productPage.logout();
-
-
-    });
-
 });
 });

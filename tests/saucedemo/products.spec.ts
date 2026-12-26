@@ -68,7 +68,4 @@ test.describe('Product Page Tests', () => {
         await expect(cartCount).toBe(1);
     });
 
-    test.afterEach(async ({productPage}) => {
-        await productPage.logout();
-    });
 });
