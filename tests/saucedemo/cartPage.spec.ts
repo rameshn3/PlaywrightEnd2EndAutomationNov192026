@@ -49,12 +49,4 @@ test.describe('Cart Page Tests', () => {
         await expect(productPage.isProductPageLoaded()).resolves.toBe(true);
     }); 
 
-    test.afterEach(async ({ loginPage, productPage }) => {
-        //logout from the application
-        
-        await productPage.logout();
-
-        await expect(loginPage.isSwagLabsLogoVisible()).resolves.toBe(true);
-        
-    });
 });
